@@ -6,8 +6,7 @@
 
 <p align="center">
   A Telegram bot that makes recorded lectures light enough to download on weak, expensive internet.<br>
-  بوت تيليجرام بيصغّر المحاضرات المسجلة عشان تنزل حتى على النت الضعيف.
-</p>
+  <span dir="rtl">بوت تيليجرام بيصغّر المحاضرات المسجلة عشان تنزل حتى على النت الضعيف.</span></p>
 
 <p align="center">
   <a href="https://t.me/khafeef_bot">Try the bot</a> ·
